@@ -3,6 +3,13 @@
 All Zana packages share one version number and are released together. A release that did
 not change this project is not listed.
 
+## 2.42.0 — unreleased
+
+### Added
+
+- `AGENTS.md` has a User interface section (FE-88) linking the Zana UI/UX standard of the installed version, for
+  whoever builds a frontend on this API; `tests/AgentsFileTest.php` checks it.
+
 ## 2.22.0 — 2026-11-14
 
 ### Added
